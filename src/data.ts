@@ -20,3 +20,4 @@ export const gigs: Gig[] = [
   { id: '7', artist: 'Valkea', stage: 'Main Stage', day: 'Saturday', time: '20:00', genre: 'Rock' },
   { id: '8', artist: 'Night Heron', stage: 'Lake Stage', day: 'Saturday', time: '22:30', genre: 'Synthwave' },
 ];
+
